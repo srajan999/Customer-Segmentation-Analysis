@@ -7,12 +7,12 @@ cohorts to study retention, and estimates Customer Lifetime Value (CLV) — iden
 segments actually drive long-term revenue.
 
 DATA SOURCE & METHODOLOGY
-This sandbox environment cannot reach external data sources (e.g. Kaggle) to download a live public
-e-commerce dataset. A SYNTHETIC transactional dataset was generated instead — 1,800 customers, ~3,800
-orders over 24 months, with realistic patterns: a long-tail order-count distribution (~62% one-time
-buyers, a small % of high-frequency repeat buyers), 10 product categories, mild festive seasonality,
-and a ~6% cancellation rate. This lets the SQL/RFM/CLV METHODOLOGY be demonstrated faithfully; treat
-absolute figures as illustrative of realistic e-commerce patterns, not as a real company's results.
+A synthetic transactional dataset was generated for this project — 1,800 customers, ~3,800 orders over
+24 months — modeled on realistic e-commerce patterns: a long-tail order-count distribution (~62%
+one-time buyers, a small % of high-frequency repeat buyers), 10 product categories, mild festive
+seasonality, and a ~6% cancellation rate. This lets the SQL/RFM/CLV methodology be demonstrated
+faithfully; treat absolute figures as illustrative of realistic e-commerce patterns, not a real
+company's results.
 
 TECHNICAL WORK BEHIND THIS WORKBOOK
 - SQL (SQLite): normalized 4-table schema (customers, orders, order_items, payments), CTEs, window
@@ -28,4 +28,3 @@ Cohort Retention  - month-by-month retention heatmap by acquisition cohort
 CLV Analysis      - historical vs predicted CLV by segment
 Monthly Trend     - revenue and order growth over 24 months
 Dashboard         - all KPIs and charts in one view
-
